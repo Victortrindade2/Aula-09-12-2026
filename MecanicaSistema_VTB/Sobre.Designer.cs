@@ -1,4 +1,4 @@
-﻿namespace MecanicaSistema_VTB
+﻿namespace MecanicaSistema_MNR
 {
     partial class Sobre
     {
@@ -28,64 +28,52 @@
         /// </summary>
         private void InitializeComponent()
         {
-            lblSobre = new Label();
+            button1 = new Button();
             label1 = new Label();
-            btnSair = new Button();
             SuspendLayout();
             // 
-            // lblSobre
+            // button1
             // 
-            lblSobre.AutoEllipsis = true;
-            lblSobre.BackColor = Color.White;
-            lblSobre.Font = new Font("Segoe UI", 25F);
-            lblSobre.Location = new Point(254, 9);
-            lblSobre.Name = "lblSobre";
-            lblSobre.Size = new Size(248, 47);
-            lblSobre.TabIndex = 0;
-            lblSobre.Text = "Sobre nós";
-            lblSobre.TextAlign = ContentAlignment.MiddleCenter;
-            lblSobre.Click += lblSobre_Click;
+            button1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.Location = new Point(62, 366);
+            button1.Name = "button1";
+            button1.Size = new Size(194, 52);
+            button1.TabIndex = 0;
+            button1.Text = "OK";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // label1
             // 
-            label1.BackColor = Color.Transparent;
-            label1.Font = new Font("Segoe UI", 20F);
-            label1.Location = new Point(178, 72);
+            label1.AutoSize = true;
+            label1.BackColor = SystemColors.ActiveCaptionText;
+            label1.Font = new Font("Microsoft PhagsPa", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.Cyan;
+            label1.Location = new Point(2, 35);
             label1.Name = "label1";
-            label1.Size = new Size(407, 266);
+            label1.Size = new Size(300, 47);
             label1.TabIndex = 1;
-            label1.Text = "Feito por:\r\n\r\nVictor Trindade Bertolon\r\n\r\nOrientado por:\r\n\r\nMatheus Nardes Rodrigues\r\n";
+            label1.Text = "Mecânica Teku©";
             label1.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // btnSair
-            // 
-            btnSair.Font = new Font("Segoe UI", 20F);
-            btnSair.Location = new Point(279, 369);
-            btnSair.Name = "btnSair";
-            btnSair.Size = new Size(195, 50);
-            btnSair.TabIndex = 2;
-            btnSair.Text = "Voltar";
-            btnSair.UseVisualStyleBackColor = true;
-            btnSair.Click += btnSair_Click;
             // 
             // Sobre
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.GrayText;
-            ClientSize = new Size(800, 450);
-            Controls.Add(btnSair);
+            BackgroundImage = Properties.Resources._181f0418809ebb01bd541c9411f5124a;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(306, 450);
             Controls.Add(label1);
-            Controls.Add(lblSobre);
+            Controls.Add(button1);
             Name = "Sobre";
             Text = "Sobre";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
-        private Label lblSobre;
+        private Button button1;
         private Label label1;
-        private Button btnSair;
     }
 }

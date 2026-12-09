@@ -1,4 +1,4 @@
-﻿namespace MecanicaSistema_VTB
+﻿namespace MecanicaSistema_MNR
 {
     partial class Login
     {
@@ -28,66 +28,66 @@
         /// </summary>
         private void InitializeComponent()
         {
-            lblLogin = new Label();
-            lblSenha = new Label();
-            btnEntrar = new Button();
-            txtSenha = new TextBox();
+            label1 = new Label();
             txtLogin = new TextBox();
+            txtSenha = new TextBox();
+            label2 = new Label();
+            btnLogar = new Button();
             SuspendLayout();
             // 
-            // lblLogin
+            // label1
             // 
-            lblLogin.AutoSize = true;
-            lblLogin.Location = new Point(190, 168);
-            lblLogin.Name = "lblLogin";
-            lblLogin.Size = new Size(37, 15);
-            lblLogin.TabIndex = 0;
-            lblLogin.Text = "Login";
-            // 
-            // lblSenha
-            // 
-            lblSenha.AutoSize = true;
-            lblSenha.Location = new Point(190, 228);
-            lblSenha.Name = "lblSenha";
-            lblSenha.Size = new Size(39, 15);
-            lblSenha.TabIndex = 1;
-            lblSenha.Text = "Senha";
-            // 
-            // btnEntrar
-            // 
-            btnEntrar.Location = new Point(276, 307);
-            btnEntrar.Name = "btnEntrar";
-            btnEntrar.Size = new Size(75, 23);
-            btnEntrar.TabIndex = 2;
-            btnEntrar.Text = "Entra";
-            btnEntrar.UseVisualStyleBackColor = true;
-            btnEntrar.Click += btnEntrar_Click_1;
-            // 
-            // txtSenha
-            // 
-            txtSenha.Location = new Point(261, 225);
-            txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(100, 23);
-            txtSenha.TabIndex = 3;
+            label1.AutoSize = true;
+            label1.Location = new Point(92, 105);
+            label1.Name = "label1";
+            label1.Size = new Size(60, 25);
+            label1.TabIndex = 0;
+            label1.Text = "Login:";
             // 
             // txtLogin
             // 
-            txtLogin.Location = new Point(261, 165);
+            txtLogin.Location = new Point(157, 102);
             txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(100, 23);
-            txtLogin.TabIndex = 4;
+            txtLogin.Size = new Size(150, 31);
+            txtLogin.TabIndex = 1;
+            // 
+            // txtSenha
+            // 
+            txtSenha.Location = new Point(157, 139);
+            txtSenha.Name = "txtSenha";
+            txtSenha.Size = new Size(150, 31);
+            txtSenha.TabIndex = 3;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(92, 142);
+            label2.Name = "label2";
+            label2.Size = new Size(64, 25);
+            label2.TabIndex = 2;
+            label2.Text = "Senha:";
+            // 
+            // btnLogar
+            // 
+            btnLogar.Location = new Point(157, 238);
+            btnLogar.Name = "btnLogar";
+            btnLogar.Size = new Size(112, 34);
+            btnLogar.TabIndex = 4;
+            btnLogar.Text = "Logar";
+            btnLogar.UseVisualStyleBackColor = true;
+            btnLogar.Click += this.btnLogar_Click;
             // 
             // Login
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ActiveCaption;
-            ClientSize = new Size(800, 450);
-            Controls.Add(txtLogin);
+            BackColor = Color.MistyRose;
+            ClientSize = new Size(417, 450);
+            Controls.Add(btnLogar);
             Controls.Add(txtSenha);
-            Controls.Add(btnEntrar);
-            Controls.Add(lblSenha);
-            Controls.Add(lblLogin);
+            Controls.Add(label2);
+            Controls.Add(txtLogin);
+            Controls.Add(label1);
             Name = "Login";
             Text = "Form1";
             ResumeLayout(false);
@@ -96,10 +96,10 @@
 
         #endregion
 
-        private Label lblLogin;
-        private Label lblSenha;
-        private Button btnEntrar;
-        private TextBox txtSenha;
+        private Label label1;
         private TextBox txtLogin;
+        private TextBox txtSenha;
+        private Label label2;
+        private Button btnLogar;
     }
 }

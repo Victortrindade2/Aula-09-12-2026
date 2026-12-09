@@ -1,4 +1,4 @@
-namespace MecanicaSistema_VTB
+namespace MecanicaSistema_MNR
 {
     internal static class Program
     {

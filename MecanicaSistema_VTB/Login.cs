@@ -1,4 +1,4 @@
-namespace MecanicaSistema_VTB
+namespace MecanicaSistema_MNR
 {
     public partial class Login : Form
     {
@@ -6,26 +6,21 @@ namespace MecanicaSistema_VTB
         {
             InitializeComponent();
         }
-        //private void btnEntrar_Click(object sander, EventArgs e)
-        //{
-        //    if (txtLogin.Text == "Jorge" && txtSenha.Text == "Richard")
-        //    {
-        //        Telainicial inicio = new Telainicial();
-        //        inicio.ShowDialog();
-        //        this.Hide();
-        //    }
-        //}
-
-        private void btnEntrar_Click_1(object sender, EventArgs e)
+        private void btnLogar_Click(object sender, EventArgs e)
         {
-            if (txtLogin.Text == "Victor" && txtSenha.Text == "1203")
+            //Verificação se os campos combinam para autenticação
+            if (txtLogin.Text == "jailson" && txtSenha.Text == "mendes")
             {
-                Telainicial inicio = new Telainicial();
+               //Instanciar a outra tela a ser aberta
+                telaInicial menu = new telaInicial();
                 
+                //Ocultar a tela de login
                 this.Hide();
 
-                inicio.ShowDialog();
+                //Abrir a tela inicial, o Menu
+                menu.ShowDialog();
             }
         }
     }
+
 }

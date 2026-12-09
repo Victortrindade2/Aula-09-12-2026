@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace MecanicaSistema_VTB
+namespace MecanicaSistema_MNR
 {
     public partial class Sobre : Form
     {
@@ -17,18 +17,11 @@ namespace MecanicaSistema_VTB
             InitializeComponent();
         }
 
-        private void lblSobre_Click(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void btnSair_Click(object sender, EventArgs e)
-        {
-            Telainicial inicio = new Telainicial();
-
-            this.Hide();
-
-            inicio.ShowDialog();
+            telaInicial telainicial2 = new telaInicial();
+            this.Close();
+            telainicial2.ShowDialog();
         }
     }
 }
