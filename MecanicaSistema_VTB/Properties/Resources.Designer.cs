@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MecanicaSistema_MNR.Properties {
+namespace CadastroCliente.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace MecanicaSistema_MNR.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("MecanicaSistema_MNR.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("CadastroCliente.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -63,19 +63,9 @@ namespace MecanicaSistema_MNR.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _181f0418809ebb01bd541c9411f5124a {
+        internal static System.Drawing.Bitmap ze_gotinha_sus {
             get {
-                object obj = ResourceManager.GetObject("181f0418809ebb01bd541c9411f5124a", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap artworks_cGZzsSI3LHT0NyfC_CV1j9Q_t500x500 {
-            get {
-                object obj = ResourceManager.GetObject("artworks-cGZzsSI3LHT0NyfC-CV1j9Q-t500x500", resourceCulture);
+                object obj = ResourceManager.GetObject("ze-gotinha-sus", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
